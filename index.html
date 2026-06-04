@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Opitmus Open Bar - Experiência Premium</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        'gold-light': '#F4E4BC',
+                        'gold-dark': '#B8860B',
+                        'charcoal': '#1A1A1A',
+                        'charcoal-light': '#2A2A2A',
+                    },
+                    fontFamily: {
+                        'display': ['Playfair Display', 'serif'],
+                        'body': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out',
+                        'fade-in-down': 'fadeInDown 0.8s ease-out',
+                        'scale-in': 'scaleIn 0.6s ease-out',
+                        'float': 'float 3s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    }
+                }
+            }
+        }
+    </script>
+
+<link href="style.css" rel="stylesheet"/></head>
+<body class="bg-black text-white font-body overflow-x-hidden">
+<!-- Header -->
+<header class="fixed top-0 w-full z-50 glass-effect animate-fade-in-down">
+<nav class="container mx-auto px-6 py-4">
+<div class="flex items-center justify-between">
+<div class="text-3xl font-display font-bold text-gradient animate-glow">
+                    Opitmus Open Bar
+                </div>
+<div class="hidden md:flex space-x-8">
+<a class="text-white hover:text-gold transition-all duration-300 font-medium relative group" href="#home">
+                        Início
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gold transition-all duration-300 group-hover:w-full"></span>
+</a>
+<a class="text-white hover:text-gold transition-all duration-300 font-medium relative group" href="#pacotes">
+                        Pacotes
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gold transition-all duration-300 group-hover:w-full"></span>
+</a>
+<a class="text-white hover:text-gold transition-all duration-300 font-medium relative group" href="#cardapio">
+                        Cardápio
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gold transition-all duration-300 group-hover:w-full"></span>
+</a>
+<a class="text-white hover:text-gold transition-all duration-300 font-medium relative group" href="#contato">
+                        Contato
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gold transition-all duration-300 group-hover:w-full"></span>
+</a>
+</div>
+</div>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center hero-bg overflow-hidden" id="home">
+<!-- Floating Elements -->
+<div class="absolute top-20 left-10 w-4 h-4 bg-gold rounded-full animate-float opacity-60"></div>
+<div class="absolute top-40 right-20 w-6 h-6 bg-gold rounded-full animate-float opacity-40" style="animation-delay: 1s;"></div>
+<div class="absolute bottom-40 left-20 w-3 h-3 bg-gold rounded-full animate-float opacity-50" style="animation-delay: 2s;"></div>
+<div class="text-center z-10 px-6 animate-fade-in-up">
+<div class="mb-8">
+<h1 class="text-7xl md:text-9xl font-display font-black mb-4 leading-none">
+<span class="text-gradient block animate-scale-in">OPITMUS</span>
+<span class="text-white block" style="animation-delay: 0.3s;">OPEN BAR</span>
+</h1>
+<div class="w-32 h-1 bg-gold mx-auto mb-8 animate-scale-in" style="animation-delay: 0.6s;"></div>
+</div>
+<p class="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto leading-relaxed animate-fade-in-up" style="animation-delay: 0.9s;">
+                Uma experiência sensorial única onde cada drink conta uma história. 
+                <br class="hidden md:block"/>
+<span class="text-gold font-medium">Criando memórias e ralizando sonhos.</span>
+</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center animate-fade-in-up" style="animation-delay: 1.2s;">
+<button class="gradient-gold text-black px-10 py-4 rounded-full font-semibold text-lg hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
+                    Descobrir Pacotes
+                </button>
+<button class="border-2 border-gold text-gold px-10 py-4 rounded-full font-semibold text-lg hover:bg-gold hover:text-black transition-all duration-300">
+                    Ver Cardápio
+                </button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+<div class="w-6 h-10 border-2 border-gold rounded-full flex justify-center">
+<div class="w-1 h-3 bg-gold rounded-full mt-2 animate-pulse"></div>
+</div>
+</div>
+</section>
+<!-- Pacotes Section -->
+<section class="py-32 bg-charcoal relative" id="pacotes">
+<div class="container mx-auto px-6">
+<div class="text-center mb-20 animate-fade-in-up">
+<h2 class="text-5xl md:text-7xl font-display font-bold mb-6">
+<span class="text-gradient">Nossos Pacotes</span>
+</h2>
+<p class="text-xl text-gray-400 max-w-2xl mx-auto">
+                    Escolha a experiência perfeita para sua ocasião especial
+                <div>
+<span class="text-gold font-medium">Eventos em Geral</span>
+</div></p>
+<div class="w-24 h-1 bg-gold mx-auto mt-8"></div>
+</div>
+<div class="grid lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+<!-- Pacote Bronze -->
+<div class="glass-effect rounded-2xl p-8 text-center card-hover group">
+<div class="mb-6">
+<div class="w-16 h-16 bg-gradient-to-br from-amber-600 to-amber-800 rounded-full mx-auto mb-4 flex items-center justify-center">
+<span class="text-2xl">🥉</span>
+</div>
+<h3 class="text-3xl font-display font-bold text-gold mb-2">BRONZE</h3>
+<div class="text-5xl font-bold text-white mb-2"></div>
+<p class="text-gray-400">por pessoa</p>
+</div>
+<ul class="text-gray-300 space-y-4 mb-8 text-left">
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>3 horas de open bar</span>
+</li>
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>Drinks clássicos selecionados</span>
+</li>
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>Petiscos tradicionais</span>
+</li>
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>Até 20 pessoas</span>
+</li>
+</ul>
+<button class="w-full bg-gold text-black py-4 rounded-full font-semibold text-lg hover:bg-gold-dark transition-all duration-300 group-hover:scale-105">
+                        Escolher Bronze
+                    </button>
+</div>
+<!-- Pacote Prata -->
+<div class="glass-effect rounded-2xl p-8 text-center card-hover group relative border-2 border-gold">
+<div class="absolute -top-4 left-1/2 transform -translate-x-1/2 gradient-gold text-black px-6 py-2 rounded-full text-sm font-bold">
+                        MAIS POPULAR
+                    </div>
+<div class="mb-6 mt-4">
+<div class="w-16 h-16 bg-gradient-to-br from-gray-400 to-gray-600 rounded-full mx-auto mb-4 flex items-center justify-center">
+<span class="text-2xl">🥈</span>
+</div>
+<h3 class="text-3xl font-display font-bold text-gold mb-2">PRATA</h3>
+<div class="text-5xl font-bold text-white mb-2"></div>
+<p class="text-gray-400">por pessoa</p>
+</div>
+<ul class="text-gray-300 space-y-4 mb-8 text-left">
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>4 horas de open bar</span>
+</li>
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>Drinks premium e autorais</span>
+</li>
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>Petiscos gourmet</span>
+</li>
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>Até 40 pessoas</span>
+</li>
+</ul>
+<button class="w-full gradient-gold text-black py-4 rounded-full font-semibold text-lg hover:scale-105 transition-all duration-300 shadow-lg">
+                        Escolher Prata
+                    </button>
+</div>
+<!-- Pacote Ouro -->
+<div class="glass-effect rounded-2xl p-8 text-center card-hover group">
+<div class="mb-6">
+<div class="w-16 h-16 bg-gradient-to-br from-gold to-gold-dark rounded-full mx-auto mb-4 flex items-center justify-center">
+<span class="text-2xl">🥇</span>
+</div>
+<h3 class="text-3xl font-display font-bold text-gold mb-2">OURO</h3>
+<div class="text-5xl font-bold text-white mb-2"></div>
+<p class="text-gray-400">por pessoa</p>
+</div>
+<ul class="text-gray-300 space-y-4 mb-8 text-left">
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>Open bar ilimitado</span>
+</li>
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>Drinks exclusivos da casa</span>
+</li>
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>Buffet gourmet completo</span>
+</li>
+<li class="flex items-center">
+<span class="text-gold mr-3">✓</span>
+<span>Pessoas ilimitadas</span>
+</li>
+</ul>
+<button class="w-full bg-gold text-black py-4 rounded-full font-semibold text-lg hover:bg-gold-dark transition-all duration-300 group-hover:scale-105">
+                        Escolher Ouro
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Cardápio Section -->
+<section class="py-32 bg-black relative" id="cardapio">
+<div class="container mx-auto px-6">
+<div class="text-center mb-20 animate-fade-in-up">
+<h2 class="text-5xl md:text-7xl font-display font-bold mb-6">
+<span class="text-gradient">Cardápio Exclusivo</span>
+</h2>
+<p class="text-xl text-gray-400 max-w-2xl mx-auto">
+                    Cada drink é uma obra de arte, cada sabor uma experiência única
+                </p>
+<div class="w-24 h-1 bg-gold mx-auto mt-8"></div>
+</div>
+<div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto mb-16">
+<!-- Drinks Clássicos -->
+<div class="glass-effect rounded-2xl p-8 card-hover">
+<div class="text-center mb-8">
+<h3 class="text-3xl font-display font-bold text-gold mb-2">CLÁSSICOS REFINADOS</h3>
+<p class="text-gray-400">Tradição com toque contemporâneo</p>
+</div>
+<div class="space-y-6">
+<div class="menu-item flex justify-between items-start border-b border-gray-800 pb-4">
+<div class="flex-1">
+<h4 class="text-white font-semibold text-lg mb-1">Caipirinha</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Cachaça artesanal envelhecida, limão tahiti, açúcar demerara</p>
+</div>
+<span class="text-gold font-bold text-xl ml-4"></span>
+</div>
+<div class="menu-item flex justify-between items-start border-b border-gray-800 pb-4">
+<div class="flex-1">
+<h4 class="text-white font-semibold text-lg mb-1">Mojito</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Rum cubano, hortelã fresca, limão, açúcar mascavo, água com gás</p>
+</div>
+<span class="text-gold font-bold text-xl ml-4"></span>
+</div>
+<div class="menu-item flex justify-between items-start border-b border-gray-800 pb-4">
+<div class="flex-1">
+<h4 class="text-white font-semibold text-lg mb-1">Pina Colada</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Abacaxi, acuçar, leite de cocô, vodka</p>
+</div>
+<span class="text-gold font-bold text-xl ml-4"></span>
+</div>
+<div class="menu-item flex justify-between items-start">
+<div class="flex-1">
+<h4 class="text-white font-semibold text-lg mb-1">Cosmopolitan Rosé</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Vodka premium, triple sec, cranberry, limão, toque de rosas</p>
+</div>
+<span class="text-gold font-bold text-xl ml-4"></span>
+</div>
+</div>
+</div>
+<!-- Drinks Especiais -->
+<div class="glass-effect rounded-2xl p-8 card-hover border border-gold">
+<div class="text-center mb-8">
+<h3 class="text-3xl font-display font-bold text-gold mb-2">ASSINATURA OPITMUS</h3>
+<p class="text-gray-400">Criações exclusivas dos nossos mixologistas</p>
+</div>
+<div class="space-y-6">
+<div class="menu-item flex justify-between items-start border-b border-gray-800 pb-4">
+<div class="flex-1">
+<h4 class="text-white font-semibold text-lg mb-1">Opitmus Signature ⭐</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Receita secreta da casa com blend de destilados premium</p>
+</div>
+<span class="text-gold font-bold text-xl ml-4"></span>
+</div>
+<div class="menu-item flex justify-between items-start border-b border-gray-800 pb-4">
+<div class="flex-1">
+<h4 class="text-white font-semibold text-lg mb-1">Golden Martini</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Gin premium, vermute seco, azeitona dourada, twist de limão</p>
+</div>
+<span class="text-gold font-bold text-xl ml-4"></span>
+</div>
+<div class="menu-item flex justify-between items-start border-b border-gray-800 pb-4">
+<div class="flex-1">
+<h4 class="text-white font-semibold text-lg mb-1">Black &amp; Gold</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Whiskey 12 anos, licor dourado, especiarias orientais, gelo esférico</p>
+</div>
+<span class="text-gold font-bold text-xl ml-4"></span>
+</div>
+<div class="menu-item flex justify-between items-start">
+<div class="flex-1">
+<h4 class="text-white font-semibold text-lg mb-1">Negroni Imperial</h4>
+<p class="text-gray-400 text-sm leading-relaxed">Gin artesanal, Campari, vermute rosso, casca de laranja flambada</p>
+</div>
+<span class="text-gold font-bold text-xl ml-4"></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Contato Section -->
+<section class="py-32 bg-charcoal relative" id="contato">
+<div class="container mx-auto px-6">
+<div class="text-center mb-20 animate-fade-in-up">
+<h2 class="text-5xl md:text-7xl font-display font-bold mb-6">
+<span class="text-gradient">Vamos Conversar</span>
+</h2>
+<p class="text-xl text-gray-400 max-w-2xl mx-auto">
+                    Pronto para criar momentos inesquecíveis? Entre em contato conosco
+                </p>
+<div class="w-24 h-1 bg-gold mx-auto mt-8"></div>
+</div>
+<div class="grid lg:grid-cols-2 gap-16 max-w-6xl mx-auto">
+<!-- Informações -->
+<div class="glass-effect rounded-2xl p-8 card-hover">
+<h3 class="text-3xl font-display font-bold text-gold mb-8 text-center">Informações</h3>
+<div class="space-y-6">
+<div class="flex items-start group">
+<div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center mr-4 group-hover:scale-110 transition-transform">
+<span class="text-black text-xl">📍</span>
+</div>
+<div>
+<h4 class="text-white font-semibold mb-1">Localização</h4>
+<p class="text-gray-400">Rua dos Bares Premium, 123<br/>Centro - Porto Real, RJ  </p>
+</div>
+</div>
+<div class="flex items-start group">
+<div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center mr-4 group-hover:scale-110 transition-transform">
+<span class="text-black text-xl">📞</span>
+</div>
+<div>
+<h4 class="text-white font-semibold mb-1">Telefone</h4>
+<p class="text-gray-400">(24) 99907-6983<br/>WhatsApp disponível 24h</p>
+</div>
+</div>
+<div class="flex items-start group">
+<div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center mr-4 group-hover:scale-110 transition-transform">
+<span class="text-black text-xl">📩 </span>
+</div>
+<div>
+<h4 class="text-white font-semibold mb-1">Email</h4>
+<p class="text-gray-400">contato@opitmusopenbar.com<br/>reservas@opitmusopenbar.com</p>
+</div>
+</div>
+<div class="flex items-start group">
+<div class="w-12 h-12 bg-gold rounded-full flex items-center justify-center mr-4 group-hover:scale-110 transition-transform">
+<span class="text-black text-xl">🕒</span>
+</div>
+<div>
+<h4 class="text-white font-semibold mb-1">Funcionamento</h4>
+<p class="text-gray-400">Terça a Domingo<br/>18h às 2h da manhã</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Formulário -->
+<div class="glass-effect rounded-2xl p-8 card-hover border border-gold">
+<h3 class="text-3xl font-display font-bold text-gold mb-8 text-center">Faça sua Reserva</h3>
+<form class="space-y-6">
+<div class="grid md:grid-cols-2 gap-4">
+<input class="w-full bg-charcoal-light border border-gray-600 rounded-lg px-4 py-4 text-white placeholder-gray-400 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20 transition-all" placeholder="Seu nome completo" type="text"/>
+<input class="w-full bg-charcoal-light border border-gray-600 rounded-lg px-4 py-4 text-white placeholder-gray-400 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20 transition-all" placeholder="Seu melhor email" type="email"/>
+</div>
+<div class="grid md:grid-cols-2 gap-4">
+<input class="w-full bg-charcoal-light border border-gray-600 rounded-lg px-4 py-4 text-white placeholder-gray-400 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20 transition-all" placeholder="Seu telefone/WhatsApp" type="tel"/>
+<select class="w-full bg-charcoal-light border border-gray-600 rounded-lg px-4 py-4 text-white focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20 transition-all">
+<option value="">Escolha um pacote</option>
+<option value="bronze">Bronze - </option>
+<option value="prata">Prata - </option>
+<option value="ouro">Ouro - </option>
+</select>
+</div>
+<textarea class="w-full bg-charcoal-light border border-gray-600 rounded-lg px-4 py-4 text-white placeholder-gray-400 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/20 transition-all resize-none" placeholder="Conte-nos mais sobre seu evento..." rows="4"></textarea>
+<button class="w-full gradient-gold text-black py-4 rounded-full font-semibold text-lg hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl" type="submit">
+                            Enviar Solicitação
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-black border-t border-gold py-16">
+<div class="container mx-auto px-6">
+<div class="text-center">
+<div class="text-4xl font-display font-bold text-gradient mb-6">Opitmus Open Bar</div>
+<p class="text-gray-400 mb-8 text-lg">Onde cada momento se torna uma experiência premium</p>
+<div class="flex justify-center space-x-8 mb-8">
+<a class="w-12 h-12 bg-gold rounded-full flex items-center justify-center text-black hover:scale-110 transition-transform" href="https://www.instagram.com/optimusopenbar?igsh=aHhiMDg1NDRmNnp0" target="_blank">
+<span class="font-bold">IG</span>
+</a>
+<a class="w-12 h-12 bg-gold rounded-full flex items-center justify-center text-black hover:scale-110 transition-transform" href="https://api.whatsapp.com/send?phone=5524981222684&amp;text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os." target="_blank">
+<span class="font-bold">WA</span>
+</a>
+</div>
+<div class="border-t border-gray-800 pt-8">
+<p class="text-gray-500">© 2024 Opitmus Open Bar. Todos os direitos reservados.</p>
+<p class="text-gray-600 text-sm mt-2">Desenvolvido com paixão para experiências únicas</p>
+<p class="text-gray-700 text-sm mt-2">Desenvolvido por Junior Oliveira</p>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Parallax effect
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallaxElements = document.querySelectorAll('.parallax');
+            
+            parallaxElements.forEach(element => {
+                const speed = element.dataset.speed || 0.5;
+                element.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('[class*="animate-"]').forEach(el => {
+            el.style.animationPlayState = 'paused';
+            observer.observe(el);
+        });
+    </script>
+</div></section></body>
+</html>
